@@ -1,0 +1,164 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+h4 {
+  color: rgb(43, 42, 42);
+}
+
+.App {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: azure;
+  padding: 20px 20px;
+}
+
+p {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.container {
+  border: 1px solid gray;
+  border-radius: 10px;
+  padding: 10px 10px;
+  max-width: 500px;
+  box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.3);
+  background: white;
+}
+
+.topSection p {
+  margin: 10px 0;
+}
+
+.filterOptions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.filterButton {
+  background-color: black;
+  color: white;
+  font-weight: bold;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.notes {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.noteCard {
+  border: 1px solid gray;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 15px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 8px 15px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: rgb(149, 212, 216);
+}
+
+.notStarted {
+  background: greenyellow;
+  width: fit-content;
+  padding: 3px 5px;
+  border-radius: 10px;
+  margin-top: 5px;
+}
+
+.started {
+  background: skyblue;
+  width: fit-content;
+  padding: 3px 5px;
+  border-radius: 10px;
+  margin-top: 5px;
+}
+.done {
+  background: yellow;
+  width: fit-content;
+  padding: 3px 5px;
+  border-radius: 10px;
+  margin-top: 5px;
+}
+
+input {
+  border: 1px solid rgb(172, 166, 166);
+  font-size: 14px;
+  outline: none;
+  border-radius: 5px;
+  padding: 8px 15px;
+}
+
+select {
+  border: 1px solid rgb(172, 166, 166);
+  font-size: 14px;
+  outline: none;
+  border-radius: 5px;
+  padding: 8px 15px;
+}
+
+.newNoteTitle {
+  margin: 10px 0;
+}
+.noNotesHeading {
+  margin: 20px 0;
+}
+
+.leftSide {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@media screen and (max-width: 560px) {
+  button {
+    font-size: 12px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  h3 {
+    font-size: 16px;
+  }
+
+  p {
+    font-size: 13px;
+  }
+}
