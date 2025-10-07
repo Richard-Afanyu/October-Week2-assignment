@@ -37,7 +37,10 @@ function App() {
 
   const handleAdd = async () => {
     try {
-      const res = await axios.post("http://localhost:3001/api/notes", noteInfo);
+      const res = await axios.post(
+        "http://server-tau-one-41.vercel.app/api/notes",
+        noteInfo
+      );
       alert("Note added successfully!");
 
       // clear form
@@ -47,7 +50,7 @@ function App() {
         duedate: "",
       });
     } catch (err) {
-      console.error("❌ Error adding note:", err);
+      console.error(" Error adding note:", err);
       alert("Failed to add note. Check console for details.");
     }
   };
@@ -55,7 +58,7 @@ function App() {
   const handleUpdate = async (id) => {
     try {
       const res = await axios.put(
-        `http://localhost:3001/api/notes/${id}/status`
+        `http://server-tau-one-41.vercel.app/api/notes/${id}/status`
       );
       const updatedNote = res.data.note;
 
@@ -71,7 +74,7 @@ function App() {
 
   const handleRemove = async (id) => {
     try {
-      await axios.delete(`http://localhost:3001/api/notes/${id}`);
+      await axios.delete(`http://server-tau-one-41.vercel.app/api/notes/${id}`);
       alert("Note deleted successfully!");
       // refresh the list
       setNotes(notes.filter((note) => note._id !== id));
@@ -83,7 +86,7 @@ function App() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:3001/get")
+      .get("http://server-tau-one-41.vercel.app/get")
       .then((result) => setNotes(result.data))
       .catch((err) => console.log(err));
   }, [notes]);
@@ -116,7 +119,7 @@ function App() {
       <div className="container">
         {/* top section */}
         <div className="topSection">
-          <h2>Re-make of the notes app</h2>
+          <h2>Note app finale</h2>
           <p>
             Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ducimus
             molestiae voluptatem sint. Architecto, asperiores pariatur.
